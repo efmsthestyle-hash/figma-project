@@ -1,0 +1,239 @@
+*{
+ margin: 0 ;
+ padding: 0;
+ box-sizing: border-box;
+}
+ul,ol{
+    list-style: none;
+}
+
+
+
+
+
+
+
+a{
+text-decoration: none;
+color: inherit;
+}
+
+.row{
+display: flex;
+flex-wrap: wrap;    
+
+}
+.container{
+    max-width: 1196px;
+    margin: auto;
+}
+body{
+font-family: "Epilogue", sans-serif;;
+
+
+}
+p{
+font-size: 17px;
+color: #2d2d2d;
+font-weight: 400;
+}
+.btn{
+background-color: #2d2d2d;
+color: white;
+padding: 24px 64px;
+display: inline-block;
+}
+
+
+
+
+header{
+padding: 24px 0;
+
+
+}
+header ul{
+    gap: 24px;
+}
+
+
+header .row{
+justify-content: space-between;
+
+}
+#banner{
+
+    padding: 42px 0;
+
+}
+#banner .bannerCnt{
+width: 60%;
+
+}
+#banner .bannerImg{
+width: 40%;
+
+}
+#banner .row{
+align-items: center;
+
+
+}
+#banner h4{
+font-size: 20px;
+font-weight: 600;
+}
+#banner h1{
+font-size: 68px;
+font-weight: 600;
+margin: 24px 0;
+}
+#banner p{
+margin-bottom: 48px;
+
+}
+#logoPng .row{
+    display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 60px;
+margin-bottom: 60px;
+width: 100%;
+}
+
+
+
+
+
+
+/* cards */
+#featured{
+    padding: 106px 0;
+}
+#featured .cards{
+width: 33%;
+display: inline-block;
+text-align: center;
+
+
+}
+#featured .cards h3{
+margin: 42px 0 12px;
+
+
+}
+#featured .cards p{
+font-size: 17px;
+line-height: 27px;
+padding: 40px;
+
+}
+#cardsTitle .row{
+gap: 15px;
+
+}
+.tittleImg{
+width: calc(33% - 24px);
+
+}
+.tittleImg img{
+width: 100%;
+max-width: 100%;
+}
+#cardsTitle h2{
+text-align: center;
+margin: 24px 0 24px;
+}
+#cardsTitle h4{
+margin: 12px 0 12px;
+
+}
+#titleImg{
+margin: 60px 0 60px;
+
+}
+#cardstitle{
+    margin: 60px 0 60px;
+}
+
+#testimonial .row{
+display: flex;
+
+}
+#testimonial{
+margin:auto;
+padding: 50px;
+
+
+
+
+}
+#testimonial h2{
+text-align: center;
+margin-bottom: 50px;
+justify-content: space-between;
+}
+#testimonial p{
+margin: 12px 0 12px;
+
+}
+.nameDoc{
+padding: 0 20px 0 ;
+
+}
+
+
+
+.testDoc{
+background-color: whitesmoke;
+width:calc(33% - 15px);
+margin: auto;
+padding: 20px;
+gap: 15px;
+}
+#last h6{
+font-size: large;
+
+}
+#last{
+
+margin: 20px;
+padding: 20px;
+max-width: 100%;
+}
+
+#last h6{
+margin-bottom: 12px;
+
+}
+#last p{
+
+    margin-bottom: 12px;
+}
+.lastImg{
+    display: flex;
+    margin: auto;
+    padding: 20px;
+    gap: 20px;
+}
+.form{
+margin: 0 auto;
+width: 40%;
+max-width: 400px;
+}
+
+.form input{
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: none;
+    background-color: #f1f1f1;
+    font-size: 16px;
+}
+
+.form button{
+    background-color: #2d2d2d;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+}
